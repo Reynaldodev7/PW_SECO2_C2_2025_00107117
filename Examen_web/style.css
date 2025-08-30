@@ -1,0 +1,65 @@
+.container-main{
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+.box-main{
+
+    width: 50%;
+}
+
+.box-university{
+
+    background-color:forestgreen;
+    color:white;
+    padding: 10px;
+}
+
+.container-libro{
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.div-libro-1,
+.div-libro-2,
+.div-libro-3{
+
+    
+    width: 30%;
+}
+
+.box-footer{
+
+    background-color: cornflowerblue;
+    color: white;
+    padding: 10px;
+}
+
+.box-botones{
+
+    padding: 10px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+}
+
+.box-botones button{
+    background-color: green;
+    border-radius: 10px;
+    padding:5px;
+    cursor: pointer;
+    color: white;
+    margin: 0px 10px;
+}
+
+.imagen{
+
+    width: 100%;
+    display: none;
+}
